@@ -53,7 +53,7 @@ export function Masthead({ profile }: { profile: Profile }) {
           width={176}
           height={176}
           priority
-          className="h-28 w-28 rounded-full object-cover sm:h-36 sm:w-36"
+          className="h-36 w-36 rounded-full object-cover sm:h-48 sm:w-48"
         />
       </figure>
     </div>
