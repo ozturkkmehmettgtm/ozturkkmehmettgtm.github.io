@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Cormorant_Garamond, EB_Garamond } from "next/font/google";
 import { content } from "@/lib/data";
 import "./globals.css";
@@ -103,7 +104,15 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${text.variable} ${display.variable}`}
     >
-      <body className="min-h-dvh font-sans antialiased">{children}</body>
+      <body className="min-h-dvh font-sans antialiased">
+        {children}
+        {/* Cloudflare Web Analytics */}
+        <Script
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "7b3c6487bc1b4c969d171e139a6f4eb8"}'
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }
