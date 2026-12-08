@@ -45,15 +45,15 @@ export function Masthead({ profile }: { profile: Profile }) {
         </div>
       </div>
 
-      {/* Fotoğraf: yuvarlak, açık kâğıt halkası */}
-      <figure className="order-first w-fit rounded-full border border-border p-1.5 md:order-none md:justify-self-end">
+      {/* Fotoğraf: kırpılmadan, kendi 4:3 oranında */}
+      <figure className="order-first w-fit border border-border p-1.5 md:order-none md:justify-self-end">
         <Image
           src={profile.avatar}
           alt={profile.name}
-          width={176}
-          height={176}
+          width={960}
+          height={720}
           priority
-          className="h-36 w-36 rounded-full object-cover sm:h-48 sm:w-48"
+          className="h-auto w-64 sm:w-80"
         />
       </figure>
     </div>
