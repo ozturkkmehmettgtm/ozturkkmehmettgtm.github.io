@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!--
+  CV PDF kaynağı. Yeniden üretmek için:  npm run cv   (çıktı: public/cv.pdf)
+  İçerik src/lib/data.ts ile aynı tutulmalı.
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Mehmet Öztürk — Özgeçmiş</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 12mm 15mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "EB Garamond", Georgia, serif; font-size: 9.9pt; line-height: 1.36; color: #000; }
+  h1, h2, h3, p, ul { margin: 0; }
+  ul { padding-left: 4.2mm; }
+  li { margin: .4mm 0; }
+  .muted { color: #4a4a4a; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 4mm; border-bottom: 2.2pt solid #000; }
+  h1 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 30pt; line-height: 1; }
+  .title { font-style: italic; font-size: 12pt; margin-top: 1.5mm; color: #4a4a4a; }
+  .contact { text-align: right; font-size: 9.8pt; line-height: 1.5; }
+
+  .summary { margin-top: 3.5mm; font-size: 10.4pt; }
+
+  section { margin-top: 4.2mm; }
+  h2 { display: flex; align-items: center; gap: 3mm; font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 15pt; margin-bottom: 2mm; }
+  h2::after { content: ""; flex: 1; height: 1pt; background: #000; }
+
+  .row { display: grid; grid-template-columns: 1fr 30mm; gap: 4mm; margin-bottom: 2.4mm; break-inside: avoid; }
+  .row:last-child { margin-bottom: 0; }
+  .date { text-align: right; font-style: italic; color: #4a4a4a; }
+  h3 { font-size: 10.8pt; font-weight: 700; }
+  .org { font-size: 10pt; }
+  .desc { margin-top: 1mm; }
+  .stack { margin-top: .8mm; font-size: 9.4pt; color: #4a4a4a; }
+
+  .skills { display: grid; grid-template-columns: 34mm 1fr; row-gap: 1.6mm; column-gap: 4mm; }
+  .skills dt { font-weight: 700; }
+  .skills dd { margin: 0; }
+  .note { font-style: italic; color: #4a4a4a; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Mehmet Öztürk</h1>
+    <p class="title">Yapay Zeka Geliştiricisi</p>
+  </div>
+  <div class="contact">
+    ozturkkmehmett44@gmail.com<br>
+    ozturkkmehmettgtm.github.io<br>
+    Ankara, Türkiye
+  </div>
+</header>
+
+<p class="summary">Yaklaşık 1,5 yıldır derin öğrenme, makine öğrenmesi, doğal dil işleme, büyük dil modelleri (LLM) ve RAG sistemleri üzerine araştırma yapıp projeler geliştiriyorum. Uzmanlık alanlarım yapay zeka ve frontend geliştirme; backend, veritabanı ve veri hatları üzerinde de deneyimim var. Lisans eğitimime Hacettepe Üniversitesi Fen Bilgisi Öğretmenliği bölümünde devam ediyorum.</p>
+
+<section>
+  <h2>Eğitim</h2>
+  <div class="row">
+    <div>
+      <h3>Fen Bilgisi Öğretmenliği (Lisans)</h3>
+      <p class="org">Hacettepe Üniversitesi, Ankara</p>
+    </div>
+    <p class="date">Devam ediyor</p>
+  </div>
+</section>
+
+<section>
+  <h2>Deneyim</h2>
+  <div class="row">
+    <div>
+      <h3>Yapay Zeka Projeleri</h3>
+      <p class="org">Ankara Üniversitesi — Yapay Zeka Enstitüsü, Ankara</p>
+      <ul class="desc">
+        <li>Derin öğrenme ve makine öğrenmesi modellerini geliştirme, eğitme ve değerlendirme.</li>
+        <li>Görüntü işleme, doğal dil işleme ve büyük dil modellerine (LLM) dayalı uygulamalar geliştirme.</li>
+        <li>Regresyon ve sınıflandırma problemleri üzerine akademik makaleler (yayın süreci sürüyor).</li>
+      </ul>
+      <p class="stack">Python, Derin Öğrenme, Makine Öğrenmesi, NLP, LLM</p>
+    </div>
+    <p class="date">2025 – Günümüz</p>
+  </div>
+  <div class="row">
+    <div>
+      <h3>Gönüllü Stajyer</h3>
+      <p class="org">Ankara Üniversitesi — Yapay Zeka Enstitüsü, Ankara</p>
+      <p class="desc">Kristal ve kayaçları derin öğrenme yöntemleriyle sınıflandırmak üzerine çalışma; görüntü tabanlı sınıflandırma modellerini fen bilimleri bilgisiyle bütünleştirme.</p>
+      <p class="stack">Görüntü İşleme, Derin Öğrenme, Python</p>
+    </div>
+    <p class="date">2027 · Planlanan</p>
+  </div>
+</section>
+
+<section>
+  <h2>Projeler</h2>
+  <div class="row">
+    <div>
+      <h3>Erken Evre Akciğer Kanseri Teşhis Sistemi</h3>
+      <p class="desc">BT görüntülerini ve Türkçe hasta kayıtlarını birlikte ele alarak akciğer nodülleri için risk skoru ve hekime açıklanabilir rapor üreten klinik karar destek sistemi. Görüntüler derin öğrenme, klinik metinler NLP ve LLM yöntemleriyle işlenir; son kararı Jev adlı deterministik model verir.</p>
+    </div>
+    <p class="date">Geliştiriliyor</p>
+  </div>
+  <div class="row">
+    <div>
+      <h3>RAG Sistemi ve Knowledge Graph</h3>
+      <p class="desc">Doküman içe aktarma hattı, anlamsal arama ve REST API'den oluşan modüler RAG sistemi; PostgreSQL, MongoDB ve Qdrant'tan oluşan üç katmanlı depolama. Bilgi grafiği bileşenini tasarlayıp geliştirdim.</p>
+    </div>
+    <p class="date"></p>
+  </div>
+  <div class="row">
+    <div>
+      <h3>Jev Fine-Tuning</h3>
+      <p class="desc">Jev modelinin alana özgü verilerle ince ayarı ve performans ölçümü.</p>
+    </div>
+    <p class="date"></p>
+  </div>
+  <div class="row">
+    <div>
+      <h3>onlinesirketim</h3>
+      <p class="desc">Web tasarımı ve SEO hizmeti veren bir girişimin kurumsal sitesi; tasarım ve geliştirme baştan sona, ayrıca SEO performansını izleyen bir otomasyon aracı.</p>
+    </div>
+    <p class="date">Yayına hazır</p>
+  </div>
+</section>
+
+<section>
+  <h2>Yetkinlikler</h2>
+  <dl class="skills">
+    <dt>Yapay Zeka</dt>
+    <dd>Makine Öğrenmesi, Derin Öğrenme, NLP, Görüntü İşleme, RAG, Fine-Tuning, Knowledge Graph, Sınıflandırma ve Regresyon</dd>
+    <dt>Programlama</dt>
+    <dd>Python, Go, TypeScript / JavaScript</dd>
+    <dt>Frontend</dt>
+    <dd>Next.js, React, TypeScript, Tailwind CSS, HTML ve CSS, SEO</dd>
+    <dt>Backend ve Veri</dt>
+    <dd>PostgreSQL, MongoDB, Qdrant, FastAPI, Docker</dd>
+    <dt>Diller</dt>
+    <dd>Türkçe (Anadil), İngilizce (B1+)</dd>
+  </dl>
+</section>
+
+</body>
+</html>
