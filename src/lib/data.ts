@@ -37,7 +37,7 @@ export const content: Content = {
     },
     email: "ozturkkmehmett44@gmail.com",
     resumeUrl: "/cv.pdf",
-    avatar: "/avatar.svg",
+    avatar: "/avatar.jpg",
     socials: [
       {
         label: { tr: "E-posta", en: "Email" },

@@ -60,7 +60,7 @@ eksik/yanlış alan girersen derleme sırasında uyarı alırsın.
 | Dosya | Açıklama |
 |------|----------|
 | `public/cv.pdf` | CV PDF'i. `scripts/cv.html` düzenlenip `npm run cv` ile yeniden üretilir. |
-| `public/avatar.svg` | Profil fotoğrafı (şu an baş harfli geçici görsel). `.jpg/.png` kullanırsan `data.ts`'teki `avatar` yolunu güncelle. |
+| `public/avatar.jpg` | Profil fotoğrafı. `.jpg/.png` kullanırsan `data.ts`'teki `avatar` yolunu güncelle. |
 | `public/og.svg` | Sosyal paylaşım görseli. En iyi uyum için **1200×630 PNG** öneririm: `og.png` ekleyip `data.ts`'teki `ogImage`'i `/og.png` yap. |
 | `public/icon.svg` | Favicon / site ikonu (monogram). |
 | `public/projects/*.svg` | Proje kapak görselleri. |
