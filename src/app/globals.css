@@ -3,21 +3,22 @@
 @tailwind utilities;
 
 /*
- * Vintage kâğıt teması. Renkler RGB kanalları olarak tanımlanır (alpha
- * desteği için). Eskimiş kâğıt zemin, koyu sepya mürekkep ve tek bir
- * kahverengi vurgu (--accent).
+ * Renkler: tek bir kum tonundan türetilmiş açık-koyu bir skala. RGB kanalları
+ * olarak tanımlanır (alpha desteği için). En açık ton zemin, orta ton vurgu
+ * (çizgiler, düğme), en koyu tonlar yazı ve iletişim bandı.
  */
 @layer base {
   :root {
-    /* Ana renkler: beyaz zemin, siyah mürekkep */
-    --background: 232 236 241; /* #E8ECF1 — açık gri-mavi */
-    --foreground: 0 0 0; /* #000000 */
-    --muted: 228 232 238; /* #E4E8EE */
-    --muted-foreground: 82 82 82; /* #525252 */
-    --card: 247 248 250; /* #F7F8FA */
-    --border: 210 216 224; /* #D2D8E0 */
-    --accent: 0 0 0; /* vurgu: siyah */
+    /* Zemin #F3ECE1 — Yazı #2E2418 — Vurgu #8A6A40 — Bant #3B2F22 */
+    --background: 243 236 225;
+    --foreground: 46 36 24;
+    --muted: 233 223 207;
+    --muted-foreground: 122 106 85;
+    --card: 248 243 236;
+    --border: 220 203 178;
+    --accent: 138 106 64;
     --accent-foreground: 255 255 255;
+    --band: 59 47 34;
 
 
     color-scheme: light;

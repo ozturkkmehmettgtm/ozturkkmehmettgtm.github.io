@@ -44,6 +44,16 @@ export const content: Content = {
         href: "mailto:ozturkkmehmett44@gmail.com",
         icon: "mail",
       },
+      {
+        label: { tr: "GitHub", en: "GitHub" },
+        href: "https://github.com/ozturkkmehmettgtm",
+        icon: "github",
+      },
+      {
+        label: { tr: "LinkedIn", en: "LinkedIn" },
+        href: "https://www.linkedin.com/in/mehmet-%C3%B6zt%C3%BCrk-651239455",
+        icon: "linkedin",
+      },
     ],
   },
 
@@ -59,8 +69,8 @@ export const content: Content = {
         en: "My areas of specialisation are artificial intelligence and frontend development, and I have also gained experience with backend systems, databases and data pipelines. As a result, I can take ownership of every stage of a project: preparing the data, developing the model, designing the interface and deploying it.",
       },
       {
-        tr: "Şu anda Ankara Üniversitesi Yapay Zeka Enstitüsü'ndeki derin öğrenme ve makine öğrenmesi projelerinde görev alıyorum. Önümüzdeki dönem aynı enstitüde gönüllü staj yaparak kristal ve kayaçları yapay zeka yöntemleriyle sınıflandırmaya çalışacağım; bu çalışma, fen bilimleri eğitimimi yapay zeka deneyimimle buluşturuyor.",
-        en: "I currently take part in deep learning and machine learning projects at Ankara University's Artificial Intelligence Institute. Next term I will join the same institute as a volunteer intern to classify crystals and rocks with AI methods, work that connects my science education with my experience in artificial intelligence.",
+        tr: "Şu anda Ankara Üniversitesi Yapay Zeka Enstitüsü'ndeki derin öğrenme ve makine öğrenmesi projelerinde görev alıyorum.",
+        en: "I currently take part in deep learning and machine learning projects at Ankara University's Artificial Intelligence Institute.",
       },
     ],
     highlights: [
@@ -106,24 +116,6 @@ export const content: Content = {
         },
       ],
       stack: ["Python", "Derin Öğrenme", "Makine Öğrenmesi", "NLP", "LLM"],
-    },
-    {
-      role: { tr: "Gönüllü Stajyer", en: "Volunteer Intern" },
-      company: "Ankara Üniversitesi — Yapay Zeka Enstitüsü",
-      start: "2027",
-      upcoming: true,
-      location: { tr: "Ankara, Türkiye", en: "Ankara, Türkiye" },
-      description: {
-        tr: "Kristal ve kayaçları derin öğrenme yöntemleriyle sınıflandırmak üzerine çalışacağım.",
-        en: "I will work on classifying crystals and rocks with deep learning methods.",
-      },
-      achievements: [
-        {
-          tr: "Görüntü tabanlı sınıflandırma modellerini fen bilimleri bilgisiyle bütünleştirme.",
-          en: "Combining image-based classification models with knowledge from the natural sciences.",
-        },
-      ],
-      stack: ["Görüntü İşleme", "Derin Öğrenme", "Python"],
     },
   ],
 

@@ -44,7 +44,7 @@ const BACKGROUNDS: Record<
 };
 
 /** Kâğıt rengi (globals.css --background ile aynı) */
-const paper = (alpha: number) => `rgb(232 236 241 / ${alpha})`;
+const paper = (alpha: number) => `rgb(243 236 225 / ${alpha})`;
 
 export function PageBackground({
   background,

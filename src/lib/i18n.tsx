@@ -153,8 +153,8 @@ export const ui = {
     contact: {
       title: { tr: "İletişim", en: "Contact" },
       description: {
-        tr: "Bir proje, iş birliği ya da akademik çalışma fikriniz varsa aşağıdaki kanallardan bana ulaşabilirsiniz.",
-        en: "If you have a project, collaboration or research idea, you can reach me through the channels below.",
+        tr: "Bir proje, iş birliği ya da akademik çalışma fikriniz varsa bana aşağıdan ulaşabilirsiniz.",
+        en: "If you have a project, collaboration or research idea, you can reach me below.",
       },
     },
   },

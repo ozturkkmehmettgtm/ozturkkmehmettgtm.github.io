@@ -37,7 +37,7 @@ export function About({
         {about.highlights.map((item) => (
           <div
             key={item.label.en}
-            className="flex flex-col-reverse gap-2 border-t-2 border-foreground pt-5"
+            className="flex flex-col-reverse gap-2 border-t-2 border-accent pt-5"
           >
             <dt className="text-[1.0625rem] italic leading-snug text-muted-foreground">
               {t(item.label)}

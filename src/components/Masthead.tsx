@@ -15,7 +15,7 @@ export function Masthead({ profile }: { profile: Profile }) {
   return (
     <div
       id="top"
-      className="grid items-center gap-10 border-b-[3px] border-foreground pb-14 pt-14 sm:pt-20 md:grid-cols-[1fr_auto] md:gap-14"
+      className="grid items-center gap-10 border-b-[3px] border-accent pb-14 pt-14 sm:pt-20 md:grid-cols-[1fr_auto] md:gap-14"
     >
       <div>
         <h1 className="font-serif text-[3.5rem] font-semibold leading-[1] text-foreground sm:text-[4.75rem]">
@@ -30,16 +30,10 @@ export function Masthead({ profile }: { profile: Profile }) {
           <a
             href={profile.resumeUrl}
             download
-            className="inline-flex items-center gap-2 border border-foreground bg-foreground px-4 py-2 text-background transition-colors hover:bg-white hover:text-foreground"
+            className="inline-flex items-center gap-2 border border-accent bg-accent px-4 py-2 text-accent-foreground transition-colors hover:bg-transparent hover:text-accent"
           >
             <DownloadIcon className="h-4 w-4" />
             {t(ui.hero.downloadCv)}
-          </a>
-          <a
-            href={`mailto:${profile.email}`}
-            className="text-foreground underline decoration-border decoration-1 underline-offset-[6px] hover:decoration-accent"
-          >
-            {profile.email}
           </a>
           <span className="text-muted-foreground">{t(profile.location)}</span>
         </div>

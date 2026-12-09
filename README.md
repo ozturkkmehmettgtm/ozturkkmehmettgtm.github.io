@@ -62,7 +62,7 @@ eksik/yanlış alan girersen derleme sırasında uyarı alırsın.
 | `public/cv.pdf` | CV PDF'i. `scripts/cv.html` düzenlenip `npm run cv` ile yeniden üretilir. |
 | `public/avatar.jpg` | Profil fotoğrafı. `.jpg/.png` kullanırsan `data.ts`'teki `avatar` yolunu güncelle. |
 | `public/og.svg` | Sosyal paylaşım görseli. En iyi uyum için **1200×630 PNG** öneririm: `og.png` ekleyip `data.ts`'teki `ogImage`'i `/og.png` yap. |
-| `public/icon.svg` | Favicon / site ikonu (monogram). |
+| `public/favicon.ico`, `icon-*.png`, `apple-icon.png` | Sekme logosu ("mö" harfleri). |
 | `public/projects/*.svg` | Proje kapak görselleri. |
 
 Ayrıca `data.ts` içindeki `site.url` alanını kendi domainin ile güncelle (SEO/sitemap için).

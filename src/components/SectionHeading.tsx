@@ -15,7 +15,7 @@ export function SectionHeading({
         <h2 className="font-serif text-[2.75rem] font-semibold leading-tight text-foreground sm:text-[3.4rem]">
           {title}
         </h2>
-        <span aria-hidden className="h-[2px] flex-1 bg-foreground" />
+        <span aria-hidden className="h-[2px] flex-1 bg-accent" />
       </div>
       {description ? (
         <p className="mt-2 max-w-[36rem] text-[1.0625rem] italic leading-relaxed text-muted-foreground">
